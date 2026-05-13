@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا — ياسر الدوسري</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-form { display: flex; flex-direction: column; gap: 1.25rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+.form-group label { color: var(--gold); font-size: 0.9rem; font-weight: 600; }
+.form-group input,
+.form-group textarea,
+.form-group select {
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  color: var(--text);
+  font-family: 'Tajawal', sans-serif;
+  font-size: 0.95rem;
+  width: 100%;
+  transition: border-color 0.2s;
+  direction: rtl;
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: rgba(212,175,55,0.5);
+}
+.form-group textarea { min-height: 150px; resize: vertical; }
+.form-success {
+  display: none;
+  background: rgba(39,174,96,0.1);
+  border: 1px solid rgba(39,174,96,0.3);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  color: #2ecc71;
+}
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand">
+    <div class="brand-icon">☪</div>
+    <div><span class="brand-text">ياسر الدوسري</span><span class="brand-sub">الموقع الرسمي</span></div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="about.html">السيرة</a></li>
+    <li><a href="listen.html">الاستماع</a></li>
+    <li><a href="maqamat.html">المقامات</a></li>
+    <li><a href="gallery.html">الصور</a></li>
+    <li><a href="awards.html">الجوائز</a></li>
+    <li><a href="contact.html" class="active">تواصل</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">الرئيسية</a><span class="breadcrumb-sep">›</span><span>تواصل معنا</span></div>
+  <h1>✉ تواصل معنا</h1>
+  <p>نسعد بتواصلكم واستفساراتكم واقتراحاتكم</p>
+</div>
+
+<section class="section">
+  <div class="grid-2">
+    <div>
+      <div class="section-header" style="text-align:right;margin-bottom:1.5rem">
+        <h2>أرسل رسالتك</h2>
+        <p style="color:var(--text-muted)">يمكنك التواصل معنا من خلال النموذج أدناه</p>
+      </div>
+      <div class="card">
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <div class="form-group">
+            <label>الاسم الكامل *</label>
+            <input type="text" placeholder="أدخل اسمك الكريم" required>
+          </div>
+          <div class="form-group">
+            <label>البريد الإلكتروني *</label>
+            <input type="email" placeholder="example@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>الموضوع</label>
+            <select>
+              <option value="">اختر موضوع الرسالة</option>
+              <option>استفسار عام</option>
+              <option>طلب تلاوة خاصة</option>
+              <option>دعوة لمناسبة</option>
+              <option>اقتراح أو ملاحظة</option>
+              <option>تقاسم تجربة مع التلاوة</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>رسالتك *</label>
+            <textarea placeholder="اكتب رسالتك هنا..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center">إرسال الرسالة ✉</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div style="font-size:2rem;margin-bottom:0.5rem">✅</div>
+          <h3 style="margin-bottom:0.4rem">تم إرسال رسالتك بنجاح!</h3>
+          <p style="color:var(--text-muted)">سيتم الرد عليك في أقرب وقت ممكن إن شاء الله.</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-header" style="text-align:right;margin-bottom:1.5rem">
+        <h2>وسائل التواصل</h2>
+      </div>
+      <div class="grid-2" style="grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem">
+        <div class="card" style="text-align:center;padding:1.5rem">
+          <div style="font-size:2rem;margin-bottom:0.5rem">📸</div>
+          <h4 style="color:var(--gold);font-size:0.95rem">إنستغرام</h4>
+          <p style="color:var(--text-muted);font-size:0.8rem">@yasser.aldosari</p>
+        </div>
+        <div class="card" style="text-align:center;padding:1.5rem">
+          <div style="font-size:2rem;margin-bottom:0.5rem">▶</div>
+          <h4 style="color:var(--gold);font-size:0.95rem">يوتيوب</h4>
+          <p style="color:var(--text-muted);font-size:0.8rem">Yasser Al Dosari</p>
+        </div>
+        <div class="card" style="text-align:center;padding:1.5rem">
+          <div style="font-size:2rem;margin-bottom:0.5rem">🐦</div>
+          <h4 style="color:var(--gold);font-size:0.95rem">تويتر / X</h4>
+          <p style="color:var(--text-muted);font-size:0.8rem">@YasserAldosari</p>
+        </div>
+        <div class="card" style="text-align:center;padding:1.5rem">
+          <div style="font-size:2rem;margin-bottom:0.5rem">📘</div>
+          <h4 style="color:var(--gold);font-size:0.95rem">فيسبوك</h4>
+          <p style="color:var(--text-muted);font-size:0.8rem">ياسر الدوسري الرسمي</p>
+        </div>
+      </div>
+
+      <div class="card" style="background:linear-gradient(135deg,rgba(212,175,55,0.07),transparent);border-color:rgba(212,175,55,0.2)">
+        <div class="card-icon">🕌</div>
+        <h3>العنوان</h3>
+        <p style="color:var(--text-muted);line-height:1.8;margin-top:0.5rem">المسجد الكبير — الرياض<br>المملكة العربية السعودية</p>
+        <div class="divider" style="margin:1rem 0"></div>
+        <h3 class="mb-1">أوقات الإمامة</h3>
+        <p style="color:var(--text-muted);line-height:1.8">الصلوات الخمس يومياً<br>التراويح: رمضان المبارك كاملاً<br>التهجد: العشر الأواخر من رمضان</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>ياسر الدوسري</h4><ul><li><a href="about.html">السيرة الذاتية</a></li><li><a href="biography.html">التفاصيل الكاملة</a></li></ul></div>
+      <div class="footer-col"><h4>مراحل العمر</h4><ul><li><a href="childhood.html">الطفولة</a></li><li><a href="youth.html">الشباب</a></li><li><a href="present.html">الوضع الراهن</a></li></ul></div>
+      <div class="footer-col"><h4>القرآن الكريم</h4><ul><li><a href="listen.html">قسم الاستماع</a></li><li><a href="maqamat.html">المقامات</a></li></ul></div>
+      <div class="footer-col"><h4>المزيد</h4><ul><li><a href="gallery.html">الصور</a></li><li><a href="awards.html">الجوائز</a></li><li><a href="faq.html">الأسئلة الشائعة</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 موقع الشيخ ياسر الدوسري · جميع الحقوق محفوظة · بُني بـ <span>♥</span> إحياءً لتراث القرآن الكريم</p></div>
+  </div>
+</footer>
+<script>
+function toggleNav(){document.getElementById('navMenu').classList.toggle('open');}
+function submitForm(e){
+  e.preventDefault();
+  document.querySelector('.contact-form').style.display='none';
+  document.getElementById('formSuccess').style.display='block';
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مقام الحجاز — ياسر الدوسري</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand">
+    <div class="brand-icon">☪</div>
+    <div><span class="brand-text">ياسر الدوسري</span><span class="brand-sub">الموقع الرسمي</span></div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="about.html">السيرة</a></li>
+    <li><a href="listen.html">الاستماع</a></li>
+    <li><a href="maqamat.html" class="active">المقامات</a></li>
+    <li><a href="gallery.html">الصور</a></li>
+    <li><a href="awards.html">الجوائز</a></li>
+    <li><a href="contact.html">تواصل</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">الرئيسية</a><span class="breadcrumb-sep">›</span><a href="maqamat.html">المقامات</a><span class="breadcrumb-sep">›</span><span>الحجاز</span></div>
+  <h1>🎵 مقام الحجاز</h1>
+  <p>روح الشرق ونسيم البادية — مقام العمق والأصالة العربية</p>
+</div>
+
+<section class="section">
+  <div class="card mb-4" style="background:linear-gradient(135deg,rgba(192,57,43,0.1),rgba(192,57,43,0.02));border-color:rgba(192,57,43,0.3);text-align:center;padding:3rem">
+    <div class="maqam-name" style="font-size:3rem">الحجاز</div>
+    <div class="maqam-name-en" style="font-size:1.1rem;margin-bottom:1.5rem">Hijaz — Spirit of the Arab Desert</div>
+    <p style="color:var(--text-muted);max-width:600px;margin:0 auto;line-height:1.9">سُمّي بالحجاز نسبةً إلى منطقة الحجاز في الجزيرة العربية. يحمل في طياته عبق الصحراء وسحر الليالي العربية الأصيلة. يتميز بنغمته المرتفعة في الدرجة الثانية مما يمنحه طابعاً شرقياً أصيلاً متفرداً.</p>
+  </div>
+
+  <div class="grid-3 mb-4">
+    <div class="card">
+      <div class="card-icon" style="background:rgba(192,57,43,0.15);border-color:rgba(192,57,43,0.2)">🌅</div>
+      <h3>الطابع العاطفي</h3>
+      <p style="color:var(--text-muted);line-height:1.8">يُعبّر عن الشوق والحنين والبُعد. طابعه شبيه بصوت المؤذن في الفجر — يستيقظ القلب عنده ويشعر بالبعد عن الغافلين والقرب من الله.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon" style="background:rgba(192,57,43,0.15);border-color:rgba(192,57,43,0.2)">🎼</div>
+      <h3>الخصائص الصوتية</h3>
+      <p style="color:var(--text-muted);line-height:1.8">يرتفع كثيراً في الدرجة الثانية بتون ونصف مما يخلق توتراً درامياً مميزاً. يُناسب الأصوات العميقة كصوت الشيخ ياسر تماماً.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon" style="background:rgba(192,57,43,0.15);border-color:rgba(192,57,43,0.2)">📍</div>
+      <h3>استخدامه القرآني</h3>
+      <p style="color:var(--text-muted);line-height:1.8">يُناسب آيات القصص القرآني التاريخي، وآيات الأمم السابقة، وآيات الوعد والوعيد ذات الطابع الرصين.</p>
+    </div>
+  </div>
+
+  <div class="section-header" style="text-align:right;margin-bottom:1.5rem">
+    <h2>السور البارزة بمقام الحجاز</h2>
+  </div>
+  <div class="grid-4">
+    <div class="card" style="text-align:center"><div style="font-size:1.5rem;color:#e74c3c;font-weight:900;margin-bottom:0.5rem">البقرة</div><p style="color:var(--text-muted);font-size:0.85rem">الأحكام والتشريع</p></div>
+    <div class="card" style="text-align:center"><div style="font-size:1.5rem;color:#e74c3c;font-weight:900;margin-bottom:0.5rem">الأعراف</div><p style="color:var(--text-muted);font-size:0.85rem">قصص الأنبياء</p></div>
+    <div class="card" style="text-align:center"><div style="font-size:1.5rem;color:#e74c3c;font-weight:900;margin-bottom:0.5rem">الملك</div><p style="color:var(--text-muted);font-size:0.85rem">الرصانة الإلهية</p></div>
+    <div class="card" style="text-align:center"><div style="font-size:1.5rem;color:#e74c3c;font-weight:900;margin-bottom:0.5rem">النبأ</div><p style="color:var(--text-muted);font-size:0.85rem">الخبر العظيم</p></div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="text-center">
+    <a href="maqam-bayati.html" class="btn-secondary">البياتي</a>
+    &nbsp;&nbsp;
+    <a href="maqam-saba.html" class="btn-primary">مقام الصبا ←</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>المقامات</h4><ul><li><a href="maqam-bayati.html">البياتي</a></li><li><a href="maqam-hijaz.html">الحجاز</a></li><li><a href="maqam-saba.html">الصبا</a></li><li><a href="maqam-rast.html">الراست</a></li><li><a href="maqam-nahawand.html">النهاوند</a></li></ul></div>
+      <div class="footer-col"><h4>ياسر الدوسري</h4><ul><li><a href="about.html">السيرة</a></li><li><a href="biography.html">التفاصيل</a></li></ul></div>
+      <div class="footer-col"><h4>الاستماع</h4><ul><li><a href="listen.html">قسم الاستماع</a></li><li><a href="full-quran.html">القرآن كاملاً</a></li></ul></div>
+      <div class="footer-col"><h4>المزيد</h4><ul><li><a href="gallery.html">الصور</a></li><li><a href="awards.html">الجوائز</a></li><li><a href="contact.html">تواصل</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 موقع الشيخ ياسر الدوسري · جميع الحقوق محفوظة · بُني بـ <span>♥</span> إحياءً لتراث القرآن الكريم</p></div>
+  </div>
+</footer>
+<script>function toggleNav(){document.getElementById('navMenu').classList.toggle('open');}</script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معرض الصور — ياسر الدوسري</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.photo-card {
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s;
+}
+.photo-card:hover {
+  border-color: rgba(212,175,55,0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+.photo-placeholder {
+  aspect-ratio: 4/3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #111827, #1a2235);
+  position: relative;
+  overflow: hidden;
+}
+.photo-placeholder::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(212,175,55,0.08) 0%, transparent 70%);
+}
+.photo-icon { font-size: 4rem; opacity: 0.3; position: relative; z-index: 1; }
+.photo-label-text { color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem; position: relative; z-index: 1; text-align:center; padding:0 1rem; }
+.photo-info { padding: 1rem 1.25rem; }
+.photo-title { font-weight: 700; color: #fff; margin-bottom: 0.25rem; }
+.photo-year { color: var(--gold); font-size: 0.8rem; font-weight: 600; }
+.photo-desc { color: var(--text-muted); font-size: 0.85rem; margin-top: 0.4rem; line-height: 1.6; }
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand">
+    <div class="brand-icon">☪</div>
+    <div><span class="brand-text">ياسر الدوسري</span><span class="brand-sub">الموقع الرسمي</span></div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="about.html">السيرة</a></li>
+    <li><a href="listen.html">الاستماع</a></li>
+    <li><a href="maqamat.html">المقامات</a></li>
+    <li><a href="gallery.html" class="active">الصور</a></li>
+    <li><a href="awards.html">الجوائز</a></li>
+    <li><a href="contact.html">تواصل</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">الرئيسية</a><span class="breadcrumb-sep">›</span><span>معرض الصور</span></div>
+  <h1>📷 معرض الصور</h1>
+  <p>لحظات من رحلة الشيخ ياسر الدوسري عبر السنين</p>
+</div>
+
+<section class="section">
+  <div class="stats-row" style="margin-bottom:3rem">
+    <div class="stat-box"><div class="stat-number">8</div><div class="stat-label">صور مختارة</div></div>
+    <div class="stat-box"><div class="stat-number">4</div><div class="stat-label">مراحل زمنية</div></div>
+    <div class="stat-box"><div class="stat-number">40+</div><div class="stat-label">سنة موثّقة</div></div>
+  </div>
+
+  <div class="gallery-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">👶</div>
+        <div class="photo-label-text">الشيخ ياسر في طفولته<br>مع القرآن الكريم</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">الطفل ياسر والقرآن</div>
+        <div class="photo-year">تسعينيات القرن الماضي · الرياض</div>
+        <div class="photo-desc">صورة نادرة للشيخ ياسر في سنٍّ مبكرة وهو يتلو القرآن الكريم بمجلس التحفيظ.</div>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">🕌</div>
+        <div class="photo-label-text">الشيخ ياسر يؤم المصلين<br>في إحدى المساجد الكبرى</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">إمامة المسجد — البدايات</div>
+        <div class="photo-year">مطلع الألفية الثالثة</div>
+        <div class="photo-desc">أولى صور إمامته الرسمية في مسجد كبير بالرياض وهو في مقتبل العمر.</div>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">🎙</div>
+        <div class="photo-label-text">الشيخ ياسر في استوديو التسجيل<br>تلاوة القرآن الكريم</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">تسجيل المصحف الشريف</div>
+        <div class="photo-year">2012م</div>
+        <div class="photo-desc">الشيخ ياسر في جلسة تسجيل تلاوته الكاملة للقرآن الكريم التي انتشرت عالمياً.</div>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">🌙</div>
+        <div class="photo-label-text">صلاة التراويح الرمضانية<br>المسجد الكبير بالرياض</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">رمضان في المسجد الكبير</div>
+        <div class="photo-year">رمضان 1435هـ</div>
+        <div class="photo-desc">الشيخ ياسر يؤم الآلاف في صلاة التراويح والآلاف يصطفون خارج المسجد للاستماع.</div>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">🏅</div>
+        <div class="photo-label-text">حفل تكريم الشيخ ياسر<br>في مسابقة دولية</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">لحظة التكريم</div>
+        <div class="photo-year">2015م</div>
+        <div class="photo-desc">الشيخ ياسر يتسلم جائزة تقديرية من مؤسسة إسلامية عالمية اعترافاً بمسيرته القرآنية.</div>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">📚</div>
+        <div class="photo-label-text">الشيخ ياسر في درس علمي<br>يتحدث عن علوم القرآن</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">مجلس العلم</div>
+        <div class="photo-year">2018م</div>
+        <div class="photo-desc">الشيخ ياسر في أحد مجالس العلم الشرعي يشرح أحكام التجويد والمقامات للطلاب.</div>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">🌍</div>
+        <div class="photo-label-text">الشيخ ياسر في مؤتمر إسلامي<br>دولي خارج المملكة</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">حضور دولي بارز</div>
+        <div class="photo-year">2019م</div>
+        <div class="photo-desc">الشيخ ياسر في مشاركته بمؤتمر إسلامي دولي حيث ألقى كلمة وأتحف الحضور بتلاوة مباركة.</div>
+      </div>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <div class="photo-icon">🤲</div>
+        <div class="photo-label-text">الشيخ ياسر في لحظة دعاء<br>خاشعة خلال صلاة التهجد</div>
+      </div>
+      <div class="photo-info">
+        <div class="photo-title">لحظة الخشوع</div>
+        <div class="photo-year">رمضان 2023م</div>
+        <div class="photo-desc">لقطة مؤثرة للشيخ ياسر في لحظة دعاء خاشعة خلال القنوت في ليالي رمضان الأخيرة.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>ياسر الدوسري</h4><ul><li><a href="about.html">السيرة الذاتية</a></li><li><a href="biography.html">التفاصيل الكاملة</a></li><li><a href="family.html">الحياة الأسرية</a></li></ul></div>
+      <div class="footer-col"><h4>مراحل العمر</h4><ul><li><a href="childhood.html">الطفولة</a></li><li><a href="youth.html">الشباب</a></li><li><a href="present.html">الوضع الراهن</a></li></ul></div>
+      <div class="footer-col"><h4>القرآن الكريم</h4><ul><li><a href="listen.html">قسم الاستماع</a></li><li><a href="maqamat.html">المقامات</a></li></ul></div>
+      <div class="footer-col"><h4>المزيد</h4><ul><li><a href="gallery.html">الصور</a></li><li><a href="awards.html">الجوائز</a></li><li><a href="contact.html">تواصل</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 موقع الشيخ ياسر الدوسري · جميع الحقوق محفوظة · بُني بـ <span>♥</span> إحياءً لتراث القرآن الكريم</p></div>
+  </div>
+</footer>
+<script>function toggleNav(){document.getElementById('navMenu').classList.toggle('open');}</script>
+</body>
+</html>

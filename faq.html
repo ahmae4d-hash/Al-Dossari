@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الأسئلة الشائعة — ياسر الدوسري</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  transition: border-color 0.3s;
+}
+.faq-item:hover { border-color: rgba(212,175,55,0.3); }
+.faq-question {
+  padding: 1.25rem 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-weight: 700;
+  color: #fff;
+  font-size: 1rem;
+  user-select: none;
+}
+.faq-question:hover { color: var(--gold); }
+.faq-arrow { color: var(--gold); font-size: 1.2rem; transition: transform 0.3s; flex-shrink: 0; }
+.faq-answer {
+  padding: 0 1.5rem;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+.faq-item.open .faq-answer { max-height: 500px; padding: 0 1.5rem 1.25rem; }
+.faq-item.open .faq-arrow { transform: rotate(180deg); }
+.faq-item.open .faq-question { color: var(--gold); }
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand">
+    <div class="brand-icon">☪</div>
+    <div><span class="brand-text">ياسر الدوسري</span><span class="brand-sub">الموقع الرسمي</span></div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="about.html">السيرة</a></li>
+    <li><a href="listen.html">الاستماع</a></li>
+    <li><a href="maqamat.html">المقامات</a></li>
+    <li><a href="gallery.html">الصور</a></li>
+    <li><a href="awards.html">الجوائز</a></li>
+    <li><a href="contact.html">تواصل</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">الرئيسية</a><span class="breadcrumb-sep">›</span><span>الأسئلة الشائعة</span></div>
+  <h1>❓ الأسئلة الشائعة</h1>
+  <p>إجابات على أكثر الأسئلة التي يتساءل عنها محبو الشيخ ياسر الدوسري</p>
+</div>
+
+<section class="section">
+  <div style="max-width:800px;margin:0 auto">
+    <div class="section-header" style="margin-bottom:2rem">
+      <h2>عن الشيخ ياسر</h2>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">من هو الشيخ ياسر الدوسري؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">الشيخ ياسر بن رشيد الدوسري هو أحد أبرز قراء القرآن الكريم في العالم الإسلامي المعاصر، وُلد عام 1984م في مدينة الرياض بالمملكة العربية السعودية، وحفظ القرآن الكريم في سنٍّ مبكرة. يتولى حالياً إمامة المسجد الكبير بالرياض ويُعدّ من أكثر القراء استماعاً حول العالم.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">أين يقيم الشيخ ياسر الدوسري؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">يقيم الشيخ ياسر الدوسري في مدينة الرياض، عاصمة المملكة العربية السعودية، حيث يتولى إمامة المسجد الكبير بالرياض وينشط في خدمة القرآن الكريم.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">متى وُلد الشيخ ياسر الدوسري؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">وُلد الشيخ ياسر بن رشيد الدوسري عام 1984م الميلادي في مدينة الرياض بالمملكة العربية السعودية.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">في أي عمر حفظ القرآن الكريم؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">أتمّ الشيخ ياسر الدوسري حفظ القرآن الكريم كاملاً قبل بلوغه العاشرة من عمره، وهو إنجاز استثنائي دلّ على موهبته الفريدة والتوفيق الرباني الذي حظي به.</div>
+      </div>
+
+      <div class="section-header" style="margin:2.5rem 0 1.5rem">
+        <h2>عن التلاوة والمقامات</h2>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">ما أبرز المقامات التي يستخدمها الشيخ ياسر؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">يُتقن الشيخ ياسر الدوسري عدة مقامات صوتية أبرزها: البياتي (وهو مقامه الأساسي والأشهر)، والحجاز، والصبا، والراست، والنهاوند، والعجم. يُوظّف كل مقام في السياق القرآني المناسب ليُعبّر بدقة عن معاني الآيات.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">ما رواية القراءة التي يتلو بها الشيخ ياسر؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">يتلو الشيخ ياسر الدوسري بشكل رئيسي برواية حفص عن عاصم من طريق الشاطبية وهي الرواية الأكثر انتشاراً في العالم الإسلامي. كما حصل على إجازات في روايات أخرى.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">أين يمكن الاستماع إلى تلاوات الشيخ ياسر؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">يمكن الاستماع إلى تلاوات الشيخ ياسر الدوسري على منصات عديدة: يوتيوب، سبوتيفاي، Apple Music وPodcasts، Anghami، SoundCloud، وعلى هذا الموقع في قسم الاستماع.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">هل للشيخ ياسر تلاوة كاملة للقرآن؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">نعم، للشيخ ياسر الدوسري تلاوة كاملة لجميع سور القرآن الكريم الـ 114، مُسجَّلة بجودة عالية برواية حفص عن عاصم، ومتاحة على منصات البث الرقمية وفي قسم الاستماع على هذا الموقع.</div>
+      </div>
+
+      <div class="section-header" style="margin:2.5rem 0 1.5rem">
+        <h2>عن الإمامة والمسجد</h2>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">أين يؤم الشيخ ياسر المصلين؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">يتولى الشيخ ياسر الدوسري إمامة الصلوات في المسجد الكبير بمدينة الرياض، عاصمة المملكة العربية السعودية. ويُصلي التراويح والتهجد خلال شهر رمضان المبارك أمام آلاف المصلين الذين يُذاع صوتهم على القنوات الفضائية.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">كيف يمكن حضور صلاة الشيخ ياسر مباشرةً؟ <span class="faq-arrow">▼</span></div>
+        <div class="faq-answer">يمكن حضور صلاته في المسجد الكبير بالرياض مباشرةً، وتزداد الأعداد بشكل لافت في شهر رمضان المبارك. كما تُبثّ الصلوات مباشرةً عبر القنوات الفضائية والمنصات الإلكترونية.</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div class="text-center">
+      <p style="color:var(--text-muted);margin-bottom:1rem">لم تجد إجابة لسؤالك؟</p>
+      <a href="contact.html" class="btn-primary">✉ تواصل معنا مباشرةً</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col"><h4>ياسر الدوسري</h4><ul><li><a href="about.html">السيرة الذاتية</a></li><li><a href="biography.html">التفاصيل الكاملة</a></li></ul></div>
+      <div class="footer-col"><h4>مراحل العمر</h4><ul><li><a href="childhood.html">الطفولة</a></li><li><a href="youth.html">الشباب</a></li><li><a href="present.html">الوضع الراهن</a></li></ul></div>
+      <div class="footer-col"><h4>القرآن الكريم</h4><ul><li><a href="listen.html">قسم الاستماع</a></li><li><a href="maqamat.html">المقامات</a></li></ul></div>
+      <div class="footer-col"><h4>المزيد</h4><ul><li><a href="gallery.html">الصور</a></li><li><a href="awards.html">الجوائز</a></li><li><a href="contact.html">تواصل</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 موقع الشيخ ياسر الدوسري · جميع الحقوق محفوظة · بُني بـ <span>♥</span> إحياءً لتراث القرآن الكريم</p></div>
+  </div>
+</footer>
+<script>
+function toggleNav(){document.getElementById('navMenu').classList.toggle('open');}
+function toggleFaq(el){
+  const item=el.parentElement;
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen) item.classList.add('open');
+}
+</script>
+</body>
+</html>
